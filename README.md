@@ -1,3 +1,5 @@
+[Setup, inputs and validation](REPRODUCIBILITY.md)
+
 # Comprehensive Analysis of NASA Metadata in R using Tidytext
 
 ## Project Overview
